@@ -43,19 +43,38 @@ html,body{margin:0;background:#000}
 *{box-sizing:border-box}
 .card>*,.row>*{min-width:0}
 a:focus-visible,button:focus-visible{outline:3px solid #FF5A3D;outline-offset:3px}
-.bar{font:500 15px/1 Figtree,Arial,sans-serif;color:#A8A8A8;display:flex;align-items:center;gap:8px;background:#000;border-top:1px solid #2C2C2C;padding:0 16px;height:56px;position:fixed;left:0;right:0;bottom:0;z-index:5}
-.bar a,.bar button{font:inherit;color:#E6E6E6;background:none;border:1px solid transparent;border-radius:8px;min-height:44px;min-width:44px;padding:0 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-.bar a:hover,.bar button:hover{border-color:#444}
+.bar{font:500 15px/1 Figtree,Arial,sans-serif;color:#A8A8A8;display:flex;align-items:center;gap:4px;z-index:5}
+.bar a,.bar button{font:inherit;color:#D0D0D0;background:none;border:0;border-radius:8px;min-height:40px;min-width:40px;padding:0 10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.bar a:hover,.bar button:hover{background:#1C1C1C;color:#fff}
+.bar button:disabled{color:#555;background:none;cursor:default}
 .bar button[aria-pressed=true]{color:#FF5A3D}
-.bar .sp{flex:1}
-#n{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.bar svg{width:20px;height:20px}
+.bar i{width:1px;height:18px;background:#3A3A3A;margin:0 6px}
+.bar kbd{font:600 12px/1 Figtree,Arial,sans-serif;color:#D0D0D0;background:#262626;border-radius:5px;padding:5px 8px}
+#n{min-width:60px;text-align:center;font-variant-numeric:tabular-nums}#n b{font-weight:600}
+#side{display:none}
 .s[hidden]{display:none!important}
 @media(min-width:801px){
  body{overflow:hidden}
+ #side{display:block;position:fixed;left:0;top:0;bottom:0;width:176px;overflow-y:auto;background:#111;border-right:1px solid #222;padding:12px 0;scrollbar-width:thin;scrollbar-color:#333 #111}
+ .tb{display:flex;align-items:flex-start;gap:8px;width:100%;padding:6px 12px 6px 0;background:none;border:0;cursor:pointer;color:#8F8F8F;font:500 13px/1.2 Figtree,Arial,sans-serif}
+ .tb>span:first-child{width:30px;text-align:right;flex:none;padding-top:2px}
+ .th{position:relative;display:block;width:122px;height:69px;overflow:hidden;background:#000;border-radius:7px;box-shadow:0 0 0 1px #2C2C2C;text-align:left}
+ .th .s{transform:scale(.06354);transform-origin:0 0;pointer-events:none}
+ .tb:hover .th{box-shadow:0 0 0 1px #666}
+ .tb[aria-current=true]{color:#fff}.tb[aria-current=true] .th{box-shadow:0 0 0 2px #FF7A54}
+ .bar{position:fixed;bottom:14px;transform:translateX(-50%);background:rgba(0,0,0,.72);border-radius:12px;padding:2px 6px;white-space:nowrap}
+ .fs #side{display:none}
  #stage{position:fixed;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
  .s{position:absolute;inset:0;width:1920px;height:1080px}
 }
+@media(min-width:801px) and (prefers-reduced-motion:no-preference){
+ @keyframes in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+ #stage .an{animation:in .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*90ms)}
+}
 @media(max-width:800px){
+ .bar{position:fixed;left:0;right:0;bottom:0;height:56px;background:#000;border-top:1px solid #2C2C2C;padding:0 12px}
+ .bar i{flex:1;background:none}
  .nav{display:none!important}
  body{padding-bottom:56px}
  .s{padding:44px 20px!important;border-bottom:1px solid #2C2C2C;display:block}
@@ -77,7 +96,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF5A3D;outline-offset:3p
  .s ul{padding-left:20px}
  .cover .eye{margin-top:28px!important}.s .row>div+div:not(.link){margin-top:18px}.s .btn{text-align:center}
 }
-@media print{.bar{display:none}}
+@media print{.bar,#side{display:none!important}}
 </style></head><body>
 <main id="stage">
 <section class="s cover" data-lang="es" lang="es">
@@ -431,38 +450,59 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF5A3D;outline-offset:3p
 <p class="sign">Santiago Constantopoulos</p>
 </section>
 </main>
+<nav id="side"></nav>
 <div class="bar">
-<a href="../" id="back">Portfolio</a><span class="sp"></span>
-<button class="nav" id="prev" type="button">←</button><span class="nav" id="n" aria-live="polite"></span><button class="nav" id="next" type="button">→</button>
-<span class="sp"></span>
+<button class="nav" id="prev" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><span class="nav" id="n" aria-live="polite"></span><button class="nav" id="next" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+<i class="nav"></i><button class="nav" id="rs" type="button"><span></span><kbd>R</kbd></button>
+<i class="nav"></i><a href="../" id="back">Portfolio</a><i></i>
 <button type="button" data-l="es" title="Español">ES</button><button type="button" data-l="en" title="English">EN</button>
 <button class="nav" id="fs" type="button"></button>
 </div>
 <script>
-const $=i=>document.getElementById(i),all=[...document.querySelectorAll('.s')],ok=v=>v==='es'||v==='en';
+const $=i=>document.getElementById(i),all=[...document.querySelectorAll('#stage .s')],ok=v=>v==='es'||v==='en';
 let L=new URLSearchParams(location.search).get('lang');
 if(!ok(L))try{L=localStorage.getItem('sc-lang')}catch(e){}
 if(!ok(L))L=/^es/i.test(navigator.language||'es')?'es':'en';
-let i=Math.max(0,(parseInt(location.hash.slice(1))||1)-1);
+let i=Math.max(0,(parseInt(location.hash.slice(1))||1)-1),shown,sideL;
 const mq=matchMedia('(max-width:800px)');
+// orden en que aparece cada elemento de la diapositiva
+for(const s of all){let k=0;const put=e=>{e.classList.add('an');e.style.setProperty('--i',k++)};
+ const kids=[...s.children].filter(e=>!e.matches('.push,.sign,svg'));
+ for(const e of kids)if(e.matches('.row'))for(const c of e.children)put(c);else put(e);
+ for(const e of s.querySelectorAll(':scope>svg'))put(e)}
+function side(){
+ if(sideL===L)return;sideL=L;const n=$('side');n.textContent='';n.setAttribute('aria-label',L==='en'?'Slides':'Diapositivas');
+ all.filter(s=>s.dataset.lang===L).forEach((s,k)=>{
+  const b=document.createElement('button'),t=document.createElement('span'),h=document.createElement('span'),c=s.cloneNode(true);
+  b.type='button';b.className='tb';t.textContent=k+1;h.className='th';h.inert=true;h.setAttribute('aria-hidden','true');c.hidden=false;
+  for(const a of c.querySelectorAll('a'))a.removeAttribute('href');
+  b.setAttribute('aria-label',(L==='en'?'Slide ':'Diapositiva ')+(k+1)+': '+(s.querySelector('h1,h2')||s).textContent.trim());
+  h.append(c);b.append(t,h);b.onclick=()=>to(k);n.append(b)})
+}
 function draw(){
- const set=all.filter(s=>s.dataset.lang===L);i=Math.min(set.length-1,Math.max(0,i));
+ const set=all.filter(s=>s.dataset.lang===L);i=Math.min(set.length-1,Math.max(0,i));side();
  for(const s of all)s.hidden=s.dataset.lang!==L||(!mq.matches&&s!==set[i]);
- $('n').textContent=(i+1)+' / '+set.length;$('prev').disabled=i===0;$('next').disabled=i===set.length-1;
- document.documentElement.lang=L;const en=L==='en';
+ $('n').innerHTML='<b>'+(i+1)+'</b> / '+set.length;$('prev').disabled=i===0;$('next').disabled=i===set.length-1;
+ document.documentElement.lang=L;const en=L==='en',full=!!document.fullscreenElement;
+ document.documentElement.classList.toggle('fs',full);
  document.title='Santiago Constantopoulos: '+(en?'experience and case studies':'experiencia y casos');
  $('prev').setAttribute('aria-label',en?'Previous slide':'Diapositiva anterior');$('next').setAttribute('aria-label',en?'Next slide':'Diapositiva siguiente');
- $('fs').textContent=en?'Full screen':'Pantalla completa';$('back').href='../?lang='+L;
+ $('rs').firstChild.textContent=en?'Restart':'Reiniciar';
+ $('fs').textContent=full?(en?'Exit full screen':'Salir'):(en?'Full screen':'Pantalla completa');$('back').href='../?lang='+L;
  for(const b of document.querySelectorAll('[data-l]'))b.setAttribute('aria-pressed',b.dataset.l===L);
- const st=$('stage');
- if(mq.matches)st.style.transform='';else{const w=innerWidth,h=innerHeight-56,k=Math.min(w/1920,h/1080);st.style.transform=`translate(${(w-1920*k)/2}px,${(h-1080*k)/2}px) scale(${k})`}
+ [...$('side').children].forEach((b,k)=>{b.setAttribute('aria-current',k===i);if(k===i&&shown!==i+L)b.scrollIntoView({block:'nearest'})});shown=i+L;
+ const st=$('stage'),bar=document.querySelector('.bar');
+ if(mq.matches){st.style.transform='';bar.style.left=''}
+ else{const x=full?0:176,w=innerWidth-x,h=innerHeight,k=Math.min(w/1920,h/1080);
+  st.style.transform=`translate(${x+(w-1920*k)/2}px,${(h-1080*k)/2}px) scale(${k})`;bar.style.left=x+w/2+'px'}
 }
-function go(d){i+=d;draw();if(!mq.matches)history.replaceState(null,'','#'+(i+1))}
-$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+function to(k){i=k;draw();if(!mq.matches)history.replaceState(null,'','#'+(i+1))}
+$('prev').onclick=()=>to(i-1);$('next').onclick=()=>to(i+1);$('rs').onclick=()=>to(0);
 $('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
 for(const b of document.querySelectorAll('[data-l]'))b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('sc-lang',L)}catch(e){}draw()};
 addEventListener('keydown',e=>{if(mq.matches||e.ctrlKey||e.metaKey||e.altKey)return;
- if(['ArrowRight','PageDown'].includes(e.key)||(e.key===' '&&!e.target.closest('a,button'))){e.preventDefault();go(1)}
- else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}else if(e.key==='Home')go(-99);else if(e.key==='End')go(99)});
-addEventListener('resize',draw);addEventListener('hashchange',()=>{i=(parseInt(location.hash.slice(1))||1)-1;draw()});draw();
+ const m={ArrowRight:i+1,ArrowDown:i+1,PageDown:i+1,ArrowLeft:i-1,ArrowUp:i-1,PageUp:i-1,Home:0,End:99,r:0,R:0}[e.key]??(e.key===' '&&!e.target.closest('a,button')?i+1:null);
+ if(m!==null){e.preventDefault();to(m)}});
+for(const v of ['resize','fullscreenchange'])(v==='resize'?window:document).addEventListener(v,draw);
+addEventListener('hashchange',()=>{i=(parseInt(location.hash.slice(1))||1)-1;draw()});draw();
 </script></body></html>
