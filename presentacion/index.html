@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Constantopoulos: experiencia y casos</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#000000">
+<style>
+@font-face{font-family:Amiri;src:url(fonts/amiri.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+section { box-sizing:border-box; padding:112px 128px 144px; background:#000000; color:#A8A8A8; font-family:'Figtree', Arial, sans-serif; font-size:28px; line-height:1.45; display:flex; flex-direction:column; }
+h1 { margin:0; font-family:'Amiri', Georgia, serif; font-weight:400; font-size:112px; line-height:1.12; color:#F5F5F5; }
+h2 { margin:0; font-family:'Amiri', Georgia, serif; font-weight:400; font-size:68px; line-height:1.15; color:#F5F5F5; max-width:1600px; }
+h3 { margin:0; font-family:'Amiri', Georgia, serif; font-weight:400; font-size:40px; line-height:1.2; color:#F5F5F5; }
+p { margin:0; font-size:28px; }
+b { color:#F5F5F5; font-weight:600; }
+.hot { color:#FF5A3D; }
+.eye { font-size:24px; line-height:1.3; font-weight:700; letter-spacing:5px; color:#FF5A3D; margin-bottom:12px; }
+.eye.dim { color:#8F8F8F; }
+.sub { font-size:32px; max-width:1300px; margin-top:16px; }
+.say { font-family:'Amiri', Georgia, serif; font-size:40px; line-height:1.35; color:#F5F5F5; max-width:1560px; }
+.push { flex:1; }
+.sign { position:absolute; left:128px; bottom:56px; width:1664px; font-family:'Amiri', Georgia, serif; font-size:26px; line-height:1.2; text-align:right; color:#A8A8A8; }
+.row { display:flex; gap:28px; align-items:stretch; }
+.card { flex:1; box-sizing:border-box; display:flex; flex-direction:column; gap:16px; padding:40px 36px; background:#080808; border:2px solid #2C2C2C; border-radius:18px; }
+.card.on { background:#1E0B07; border:2px solid #FF5A3D; }
+.icon { width:48px; height:48px; color:#FF5A3D; }
+.num { font-family:'Amiri', Georgia, serif; font-size:112px; line-height:1.05; color:#FF5A3D; }
+.pills { display:flex; flex-wrap:wrap; gap:14px; }
+.pill { box-sizing:border-box; padding:10px 24px; font-size:26px; line-height:1.3; color:#E6E6E6; background:#080808; border:2px solid #333333; border-radius:40px; white-space:nowrap; }
+.pill.on { border:2px solid #FF5A3D; color:#F5F5F5; }
+.link { display:flex; align-items:center; gap:14px; box-sizing:border-box; padding:12px 26px; background:#080808; border:2px solid #444444; border-radius:40px; }
+.link p { font-size:26px; line-height:1.3; white-space:nowrap; }
+.link a { color:#E6E6E6; text-decoration:none; }
+.link .ic { width:26px; height:26px; color:#FF5A3D; }
+.btn { box-sizing:border-box; padding:20px 40px; background:#FF5A3D; border-radius:10px; font-size:30px; line-height:1.3; font-weight:700; white-space:nowrap; }
+.btn a { color:#140300; text-decoration:none; }
+ul { margin:0; padding-left:32px; font-size:30px; line-height:1.4; }
+li { margin:0 0 14px; }
+li::marker { color:#FF5A3D; }
+.lbl { position:absolute; margin:0; font-size:24px; line-height:1.3; text-align:center; }
+
+html,body{margin:0;background:#000}
+*{box-sizing:border-box}
+.card>*,.row>*{min-width:0}
+a:focus-visible,button:focus-visible{outline:3px solid #FF5A3D;outline-offset:3px}
+.bar{font:500 15px/1 Figtree,Arial,sans-serif;color:#A8A8A8;display:flex;align-items:center;gap:8px;background:#000;border-top:1px solid #2C2C2C;padding:0 16px;height:56px;position:fixed;left:0;right:0;bottom:0;z-index:5}
+.bar a,.bar button{font:inherit;color:#E6E6E6;background:none;border:1px solid transparent;border-radius:8px;min-height:44px;min-width:44px;padding:0 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.bar a:hover,.bar button:hover{border-color:#444}
+.bar button[aria-pressed=true]{color:#FF5A3D}
+.bar .sp{flex:1}
+#n{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.s[hidden]{display:none!important}
+@media(min-width:801px){
+ body{overflow:hidden}
+ #stage{position:fixed;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+ .s{position:absolute;inset:0;width:1920px;height:1080px}
+}
+@media(max-width:800px){
+ .nav{display:none!important}
+ body{padding-bottom:56px}
+ .s{padding:44px 20px!important;border-bottom:1px solid #2C2C2C;display:block}
+ .s h1{font-size:44px}.s h2{font-size:34px}.s h3,.s h3[style]{font-size:25px!important}
+ .s p,.s li{font-size:17px!important}.s .eye{font-size:13px!important;letter-spacing:2.5px;margin-bottom:8px!important}
+ .s .say{font-size:23px!important}.s .num{font-size:60px!important}.s .pill,.s .link p{font-size:16px!important}
+ .s .push,.s .sign,.s>svg,.s .lbl:not(.hot){display:none}
+ .s .row,.s .row[style]{flex-direction:column;gap:14px!important;align-items:stretch!important;margin-top:24px!important}
+ .cover .row,.cierre .row{align-items:flex-start!important}
+ .s .card,.s .card[style]{flex:none!important;padding:22px 20px!important;gap:10px!important;margin-top:14px}
+ .s .row>.card,.s .row .card{margin-top:0}
+ .s>.card,.s>div,.s>p,.s .row>div{position:static!important;width:auto!important;height:auto!important}
+ .s>.card,.s>div[style]{margin-top:20px!important}
+ .s .row>div{flex:none!important}
+ .s .card h3.hot{width:112px!important;flex:none}
+ .s .icon{width:32px;height:32px;flex:none}.s .link .ic{width:20px;height:20px}
+ .s img{width:180px!important;height:180px!important}
+ .s .lbl{text-align:left;margin-top:16px}.s>.say{margin-top:22px}
+ .s ul{padding-left:20px}
+ .cover .eye{margin-top:28px!important}.s .row>div+div:not(.link){margin-top:18px}.s .btn{text-align:center}
+}
+@media print{.bar{display:none}}
+</style></head><body>
+<main id="stage">
+<section class="s cover" data-lang="es" lang="es">
+<div class="push"></div>
+<h3 style="font-size:56px">Santiago Constantopoulos</h3>
+<h1 style="margin-top:24px">Desarrollador <span class="hot">full stack .NET</span><br>y analista de sistemas</h1>
+<p class="sub" style="margin-top:40px"><b>De punta a punta.</b> Relevo con el cliente, desarrollo y llevo a producción.</p>
+<div class="push"></div>
+<p class="eye dim">BUENOS AIRES, ARGENTINA</p>
+<div class="row" style="gap:20px"><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">LinkedIn</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p><a target="_blank" rel="noopener" href="https://github.com/santiconstantopoulos">GitHub</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg><p><a href="mailto:santiagocons1206@gmail.com">santiagocons1206@gmail.com</a></p></div></div>
+</section>
+<section class="s perfil" data-lang="es" lang="es">
+<p class="eye">QUIÉN SOY</p>
+<h2>Desarrollo y <span class="hot">análisis funcional</span></h2>
+<div style="position:absolute;left:128px;top:320px;width:560px;display:flex;flex-direction:column;align-items:flex-start;gap:24px">
+<img src="foto.jpg" alt="Retrato de Santiago Constantopoulos frente a una pared de hojas verdes" style="width:360px;height:360px;object-fit:cover;border-radius:180px">
+<h3 style="font-size:48px">Santiago Constantopoulos</h3>
+<div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">Ver perfil de LinkedIn</a></p></div>
+</div>
+<div style="position:absolute;left:840px;top:336px;width:952px;display:flex;flex-direction:column;gap:36px">
+<ul><li><b>Líder técnico</b> de dos sistemas, en Bromus Software</li><li><b>Desarrollador full stack .NET</b>, en Bromus Software</li><li><b>Analista Programador Universitario</b>, UNPSJB</li><li><b>Ingeniería en Informática</b>, UADE (en curso)</li></ul>
+<div style="border-left:4px solid #FF5A3D;padding:4px 0 4px 32px"><p class="say">Hablo con quien usa el sistema, entiendo qué necesita y lo construyo.</p></div>
+<div><p class="eye">IDIOMAS</p><p>Español nativo · Inglés intermedio alto (B2)</p></div>
+</div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s trayectoria" data-lang="es" lang="es">
+<p class="eye">TRAYECTORIA · BROMUS SOFTWARE, DESDE ABRIL DE 2023</p>
+<h2>De desarrollador a <span class="hot">líder técnico</span> en menos de dos años</h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p class="eye" style="margin:0">ABR 2023 – FINES DE 2024</p><h3>Desarrollador full stack .NET</h3><p>Cinco sistemas de un grupo industrial multinacional: cadena de suministro, reporte de fallas, seguridad y medio ambiente, y los dos que después lideré.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg><p class="eye" style="margin:0">2025</p><h3>Líder técnico + producto propio</h3><p>Lideré los dos sistemas heredados y, en paralelo, desarrollé la plataforma de agro de Bromus: imágenes de drones convertidas en mapas y analítica.</p></div>
+<div class="card on"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><p class="eye" style="margin:0">2026 – HOY</p><h3>Líder técnico + plataforma nueva</h3><p>Sigo a cargo de los dos sistemas heredados y desarrollo en la plataforma que los reemplaza.</p></div>
+</div>
+<div class="card" style="flex:none;flex-direction:row;align-items:center;gap:28px;padding:22px 36px;margin-top:28px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg><p style="flex:1"><b>Proyectos universitarios en Chubut, 2024 – 2025:</b> reservas de un gimnasio, login con el ERP de una cooperativa y tableros en Power BI.</p></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s stack" data-lang="es" lang="es">
+<p class="eye">STACK Y FORMA DE TRABAJO</p>
+<h2>Construyo de <span class="hot">punta a punta</span></h2>
+<p class="sub">API, base de datos, interfaz, pruebas y publicación.</p>
+<div class="push"></div>
+<div class="row" style="gap:72px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><p class="eye">BASE</p><div class="pills"><p class="pill on">C#</p><p class="pill on">.NET</p><p class="pill on">Angular</p><p class="pill on">SQL Server</p><p class="pill on">Azure</p></div><p class="eye dim" style="margin-top:20px">BACKEND Y FRONTEND</p><div class="pills"><p class="pill">EF Core</p><p class="pill">MediatR</p><p class="pill">TypeScript</p><p class="pill">RxJS</p></div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><p class="eye">NUBE Y ENTREGA</p><div class="pills"><p class="pill">App Service</p><p class="pill">Azure SQL</p><p class="pill">Azure Functions</p><p class="pill">Azure DevOps</p></div><p class="eye dim" style="margin-top:20px">PRUEBAS</p><div class="pills"><p class="pill">xUnit</p><p class="pill">Moq</p><p class="pill">Jasmine</p><p class="pill">Karma</p><p class="pill">Playwright</p></div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><p class="eye">CON EL NEGOCIO</p><ul><li>Relevo requisitos con el cliente</li><li>Propongo mejoras a sus procesos</li><li>Sostengo lo que está en producción</li></ul></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-desafio" data-lang="es" lang="es">
+<p class="eye">CASO 1 · CAPACIDAD TÉCNICA</p>
+<h2>Una plataforma nueva que depende de datos <span class="hot">difíciles de alcanzar</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><p class="num">+20 años</p><p>tienen los sistemas que la plataforma nueva viene a reemplazar</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></svg><h3>Muchos orígenes externos</h3><p>SAP y otros sistemas, con grandes volúmenes de datos.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg><h3>Sin acceso directo</h3><p>Políticas internas y proveedores que no podían colaborar.</p></div>
+</div>
+<div class="push"></div>
+<p class="say">Y todo tenía que <span class="hot">seguir funcionando</span>: ahí se certifican horas, se imputan costos y se emiten órdenes de compra.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-opciones" data-lang="es" lang="es">
+<p class="eye">CASO 1 · CAPACIDAD TÉCNICA</p>
+<h2>Integrar cada origen o apoyarse en <span class="hot">lo que ya funcionaba</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><div class="pills"><p class="pill">Descartada por ahora</p></div><h3>Integrar directo con cada origen</h3><ul><li>La solución más limpia a largo plazo</li><li>Dependía de proveedores que no respondían</li><li>El proyecto quedaba bloqueado</li></ul></div>
+<div class="card on"><div class="pills"><p class="pill on">Elegida, como solución temporal</p></div><h3>Leer desde los sistemas heredados</h3><ul><li>Ya tenían los datos y conocíamos sus reglas</li><li>Permitía avanzar sin esperar a terceros</li><li>A cambio, nos acoplamos a lo viejo por un tiempo</li></ul></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-diseno" data-lang="es" lang="es">
+<p class="eye">CASO 1 · CAPACIDAD TÉCNICA</p>
+<h2>Los sistemas heredados como <span class="hot">puente</span></h2>
+<svg aria-label="Los datos van de los orígenes externos a los sistemas heredados y de ahí a la plataforma nueva. Una línea punteada muestra el camino directo futuro." width="1664" height="420" viewBox="0 0 1664 420" style="position:absolute;left:128px;top:320px"><g fill="none" stroke="#D0D0D0" stroke-width="3"><path d="M450 145H598M586 133L600 145L586 157"/><path d="M1062 145H1210M1198 133L1212 145L1198 157"/></g><g fill="none" stroke="#FF5A3D" stroke-width="3"><path d="M220 298V380H1444V304" stroke-dasharray="12 10"/><path d="M1432 316L1444 302L1456 316"/></g></svg>
+<div class="card" style="position:absolute;left:128px;top:320px;width:440px;height:290px"><h3>Orígenes externos</h3><p>SAP y otros sistemas del grupo</p></div>
+<div class="card" style="position:absolute;left:740px;top:320px;width:440px;height:290px"><h3>Sistemas heredados</h3><p>Siguen en producción y ya reciben esos datos</p></div>
+<div class="card on" style="position:absolute;left:1352px;top:320px;width:440px;height:290px"><h3>Plataforma nueva</h3><p>.NET, EF Core, MediatR y Angular. Recibe los datos filtrados</p></div>
+<p class="lbl" style="left:1186px;top:382px;width:160px">Stored<br>procedures</p>
+<p class="lbl hot" style="left:560px;top:716px;width:800px">Camino directo: el objetivo, a medida que se habilita cada origen</p>
+<p class="say" style="position:absolute;left:128px;top:812px;width:1560px">Los procedimientos entregan solo lo necesario, sin exponer las tablas viejas.</p>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-salida" data-lang="es" lang="es">
+<p class="eye">CASO 1 · CAPACIDAD TÉCNICA</p>
+<h2>El costo fue acoplamiento, y tiene <span class="hot">plan de salida</span></h2>
+<div class="push"></div>
+<div class="row">
+<div style="width:480px;display:flex;flex-direction:column;gap:28px"><div class="card"><p class="num">~10</p><p>procedimientos largos y críticos por reemplazar</p></div>
+<div class="card"><p class="num">~40</p><p>consultas simples que pasan a EF Core</p></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:28px"><div class="card"><h3>Reemplazo gradual</h3><p>Se migra por partes, con los dos sistemas heredados en producción.</p></div>
+<div class="card"><h3>Primer paso, en desarrollo</h3><p>Enviar las imputaciones de presupuesto directo, en lugar de un archivo diario.</p></div>
+<div class="card"><h3>Antes de activarlo, modo sombra</h3><p>Calcula sin enviar y se compara, hasta tener varios días sin diferencias.</p></div>
+</div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c2-contexto" data-lang="es" lang="es">
+<p class="eye">CASO 2 · LIDERAZGO</p>
+<h2>Liderar dos sistemas en producción mientras <span class="hot">se construye su reemplazo</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><p class="num">+1.500</p><p>usuarios y contratistas activos</p></div>
+<div class="card"><p class="num">2</p><p>sistemas a cargo como líder técnico</p></div>
+<div class="card"><p class="num">2</p><p>desarrolladores junior en mi equipo</p></div>
+</div>
+<div class="push"></div>
+<p class="say">En la plataforma nueva soy desarrollador, no líder: <span class="hot">aporto las reglas de negocio</span>, porque trabajé más años en los sistemas que reemplaza.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c2-equipo" data-lang="es" lang="es">
+<p class="eye">CASO 2 · LIDERAZGO</p>
+<h2>Cómo llevo <span class="hot">el equipo</span></h2>
+<div class="push"></div>
+<div class="row" style="gap:20px">
+<div class="card" style="padding:32px 26px"><h3>Planificación</h3><p>Reparto el trabajo y ayudo a priorizar. Si alguien se bloquea, lo ayudo.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Revisión de código</h3><p>Reviso los cambios y uso cada revisión para enseñar buenas prácticas.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Criterio frente a la IA</h3><p>Les enseño a no aceptar respuestas automáticas y a entender lo que suben.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Documentación</h3><p>Escribo en la wiki del cliente lo que solo sabía quien conoce el sistema.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Límites claros</h3><p>El código y el entorno local los decide el equipo. La infraestructura la aprueba el cliente.</p></div>
+</div>
+<div class="card on" style="flex:none;margin-top:28px"><p style="font-size:32px;color:#D6D6D6"><b>Resultado:</b> hoy cada desarrollador arma su propio entorno de trabajo con IA, analiza mejoras en paralelo, aporta desarrollos y habla con el equipo funcional por delegación mía. Entienden el negocio de punta a punta y revisan mi trabajo sin que se lo pida.</p></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c3-impacto" data-lang="es" lang="es">
+<p class="eye">CASO 3 · IMPACTO</p>
+<h2>Autorizar horas sin que <span class="hot">el sistema parezca colgado</span></h2>
+<div class="push"></div>
+<div class="row">
+<div style="flex:0 0 520px;display:flex;flex-direction:column;gap:24px"><div class="card" style="padding:26px 36px;justify-content:center;gap:8px"><p class="eye dim" style="margin:0">ANTES</p><p class="num" style="font-size:76px;color:#F5F5F5">&gt;1 min 40 s</p><p>para cargar la grilla</p></div>
+<div class="card on" style="padding:26px 36px;justify-content:center;gap:8px"><p class="eye" style="margin:0">HOY</p><p class="num">&lt;6 s</p><p>con 200 registros y más de 32 columnas</p></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><p class="eye dim">UN EJEMPLO: LA GRILLA PARA AUTORIZAR HORAS</p><p><b>Más de 150 líderes</b> autorizan o rechazan ahí las horas de unas 1.400 personas. Parecía colgada y, al recargar, congestionaban más la base de datos.</p><div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Medir</h3><p style="flex:1">Analicé capa por capa: .NET traía demasiadas entidades.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Dividir</h3><p style="flex:1">Pasé la grilla a tres vistas, una por cada tipo de hora certificable.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Optimizar</h3><p style="flex:1">Desfragmenté índices, mejoré los filtros y apliqué paginación.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Limitar</h3><p style="flex:1">Bloqueé las consultas muy abarcativas: se eligen hasta dos de los tres tipos a la vez.</p></div></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c3-ia" data-lang="es" lang="es">
+<p class="eye">CASO 3 · IMPACTO</p>
+<h2>IA en el trabajo diario, con <span class="hot">revisión humana</span></h2>
+<p class="sub">Herramientas: <b>Claude Code</b> y <b>GitHub Copilot</b>.</p>
+<div class="push"></div>
+<div class="row">
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><h3>De la historia de usuario al spec</h3><p>Una skill propia convierte un pedido o un bug en una especificación. Si es una tarea sencilla, una task automática la resuelve sola y yo reviso el resultado.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg><h3>Pasaje a QA y producción</h3><p>Otra skill prepara las ramas de cada entorno después de integrar una funcionalidad.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /><path d="m16 9-5.5 5.5L8 12" /></svg><h3>Nada sale sin revisar</h3><p>Todo el código generado se revisa antes de llegar a producción.</p></div>
+</div>
+<div class="push"></div>
+<p class="say">Ahora estoy aprendiendo a <span class="hot">construir agentes en .NET</span>, con un proyecto propio de práctica.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s cierre" data-lang="es" lang="es">
+<div class="push"></div>
+<h1>Sigamos <span class="hot">conversando</span></h1>
+<div style="display:flex;flex-direction:column;gap:20px;margin-top:48px">
+<p class="say"><span class="hot">—</span> Busco un equipo donde seguir aprendiendo, cerca del código y de los usuarios</p>
+<p class="say"><span class="hot">—</span> Puedo aportar en .NET, Angular y SQL Server, y en el relevamiento con el cliente</p>
+<p class="say"><span class="hot">—</span> Remoto, o híbrido en la Ciudad de Buenos Aires</p>
+</div>
+<div class="row" style="margin-top:64px;align-items:center"><p class="btn"><a href="mailto:santiagocons1206@gmail.com">Contacto por correo</a></p><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">LinkedIn</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p><a target="_blank" rel="noopener" href="https://github.com/santiconstantopoulos">GitHub</a></p></div></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s cover" data-lang="en" lang="en">
+<div class="push"></div>
+<h3 style="font-size:56px">Santiago Constantopoulos</h3>
+<h1 style="margin-top:24px"><span class="hot">Full stack .NET</span> developer<br>and systems analyst</h1>
+<p class="sub" style="margin-top:40px"><b>End to end.</b> I gather requirements with the client, build, and ship to production.</p>
+<div class="push"></div>
+<p class="eye dim">BUENOS AIRES, ARGENTINA</p>
+<div class="row" style="gap:20px"><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">LinkedIn</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p><a target="_blank" rel="noopener" href="https://github.com/santiconstantopoulos">GitHub</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg><p><a href="mailto:santiagocons1206@gmail.com">santiagocons1206@gmail.com</a></p></div></div>
+</section>
+<section class="s perfil" data-lang="en" lang="en">
+<p class="eye">WHO I AM</p>
+<h2>Development and <span class="hot">functional analysis</span></h2>
+<div style="position:absolute;left:128px;top:320px;width:560px;display:flex;flex-direction:column;align-items:flex-start;gap:24px">
+<img src="foto.jpg" alt="Portrait of Santiago Constantopoulos in front of a wall of green leaves" style="width:360px;height:360px;object-fit:cover;border-radius:180px">
+<h3 style="font-size:48px">Santiago Constantopoulos</h3>
+<div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">View LinkedIn profile</a></p></div>
+</div>
+<div style="position:absolute;left:840px;top:336px;width:952px;display:flex;flex-direction:column;gap:36px">
+<ul><li><b>Technical lead</b> of two systems at Bromus Software</li><li><b>Full stack .NET developer</b> at Bromus Software</li><li><b>Associate degree in programming and systems analysis</b>, UNPSJB</li><li><b>Computer Engineering degree</b>, UADE (in progress)</li></ul>
+<div style="border-left:4px solid #FF5A3D;padding:4px 0 4px 32px"><p class="say">I talk to the people who use the system, understand what they need, and build it.</p></div>
+<div><p class="eye">LANGUAGES</p><p>Native Spanish · Upper-intermediate English (B2)</p></div>
+</div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s trayectoria" data-lang="en" lang="en">
+<p class="eye">CAREER · BROMUS SOFTWARE, SINCE APRIL 2023</p>
+<h2>From developer to <span class="hot">technical lead</span> in under two years</h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p class="eye" style="margin:0">APR 2023 – LATE 2024</p><h3>Full stack .NET developer</h3><p>Five systems for a multinational industrial group: supply chain, fault reporting, health and safety, and the two I later led.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg><p class="eye" style="margin:0">2025</p><h3>Technical lead + own product</h3><p>I led the two legacy systems while developing Bromus’s own farming platform: drone images turned into maps and analytics.</p></div>
+<div class="card on"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></svg><p class="eye" style="margin:0">2026 – TODAY</p><h3>Technical lead + new platform</h3><p>I still lead the two legacy systems, and I’m a developer on the platform replacing them.</p></div>
+</div>
+<div class="card" style="flex:none;flex-direction:row;align-items:center;gap:28px;padding:22px 36px;margin-top:28px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg><p style="flex:1"><b>University projects in Chubut, 2024 – 2025:</b> a gym booking app, a login integrated with a cooperative’s ERP, and Power BI dashboards.</p></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s stack" data-lang="en" lang="en">
+<p class="eye">STACK AND WAYS OF WORKING</p>
+<h2>I build <span class="hot">end to end</span></h2>
+<p class="sub">API, database, interface, testing and release.</p>
+<div class="push"></div>
+<div class="row" style="gap:72px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><p class="eye">CORE</p><div class="pills"><p class="pill on">C#</p><p class="pill on">.NET</p><p class="pill on">Angular</p><p class="pill on">SQL Server</p><p class="pill on">Azure</p></div><p class="eye dim" style="margin-top:20px">BACKEND AND FRONTEND</p><div class="pills"><p class="pill">EF Core</p><p class="pill">MediatR</p><p class="pill">TypeScript</p><p class="pill">RxJS</p></div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><p class="eye">CLOUD AND DELIVERY</p><div class="pills"><p class="pill">App Service</p><p class="pill">Azure SQL</p><p class="pill">Azure Functions</p><p class="pill">Azure DevOps</p></div><p class="eye dim" style="margin-top:20px">TESTING</p><div class="pills"><p class="pill">xUnit</p><p class="pill">Moq</p><p class="pill">Jasmine</p><p class="pill">Karma</p><p class="pill">Playwright</p></div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><p class="eye">WITH THE BUSINESS</p><ul><li>I gather requirements with the client</li><li>I suggest process improvements</li><li>I support what is in production</li></ul></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-desafio" data-lang="en" lang="en">
+<p class="eye">CASE 1 · TECHNICAL ABILITY</p>
+<h2>A new platform that depends on data that is <span class="hot">hard to reach</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><p class="num">20+ years</p><p>is the age of the systems the new platform is replacing</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></svg><h3>Many external sources</h3><p>SAP and other systems, with large volumes of data.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg><h3>No direct access</h3><p>Internal policies, and vendors who could not help.</p></div>
+</div>
+<div class="push"></div>
+<p class="say">And everything had to <span class="hot">keep running</span>: hours are certified, costs allocated and purchase orders issued there.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-opciones" data-lang="en" lang="en">
+<p class="eye">CASE 1 · TECHNICAL ABILITY</p>
+<h2>Integrate every source, or build on <span class="hot">what already worked</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><div class="pills"><p class="pill">Ruled out for now</p></div><h3>Integrate directly with each source</h3><ul><li>The cleanest long-term solution</li><li>Depended on unresponsive vendors</li><li>Would have blocked the project</li></ul></div>
+<div class="card on"><div class="pills"><p class="pill on">Chosen, as a temporary solution</p></div><h3>Read from the legacy systems</h3><ul><li>They had the data, and we knew their rules</li><li>We could move without waiting for others</li><li>The price: coupling to the old systems for a while</li></ul></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-diseno" data-lang="en" lang="en">
+<p class="eye">CASE 1 · TECHNICAL ABILITY</p>
+<h2>The legacy systems as a <span class="hot">bridge</span></h2>
+<svg aria-label="Data flows from the external sources to the legacy systems and then to the new platform. A dashed line shows the future direct path." width="1664" height="420" viewBox="0 0 1664 420" style="position:absolute;left:128px;top:320px"><g fill="none" stroke="#D0D0D0" stroke-width="3"><path d="M450 145H598M586 133L600 145L586 157"/><path d="M1062 145H1210M1198 133L1212 145L1198 157"/></g><g fill="none" stroke="#FF5A3D" stroke-width="3"><path d="M220 298V380H1444V304" stroke-dasharray="12 10"/><path d="M1432 316L1444 302L1456 316"/></g></svg>
+<div class="card" style="position:absolute;left:128px;top:320px;width:440px;height:290px"><h3>External sources</h3><p>SAP and other group systems</p></div>
+<div class="card" style="position:absolute;left:740px;top:320px;width:440px;height:290px"><h3>Legacy systems</h3><p>Still live, and already receiving that data</p></div>
+<div class="card on" style="position:absolute;left:1352px;top:320px;width:440px;height:290px"><h3>New platform</h3><p>.NET, EF Core, MediatR and Angular. Receives filtered data</p></div>
+<p class="lbl" style="left:1186px;top:382px;width:160px">Stored<br>procedures</p>
+<p class="lbl hot" style="left:560px;top:716px;width:800px">Direct path: the goal, as each source becomes available</p>
+<p class="say" style="position:absolute;left:128px;top:812px;width:1560px">The procedures return only what is needed, without exposing the old tables.</p>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c1-salida" data-lang="en" lang="en">
+<p class="eye">CASE 1 · TECHNICAL ABILITY</p>
+<h2>The cost was coupling, and there is <span class="hot">an exit plan</span></h2>
+<div class="push"></div>
+<div class="row">
+<div style="width:480px;display:flex;flex-direction:column;gap:28px"><div class="card"><p class="num">~10</p><p>long, critical procedures to replace</p></div>
+<div class="card"><p class="num">~40</p><p>simple queries moving to EF Core</p></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:28px"><div class="card"><h3>Gradual replacement</h3><p>We migrate piece by piece, with both legacy systems still live.</p></div>
+<div class="card"><h3>First step, in development</h3><p>Send budget allocations directly, instead of through a daily file.</p></div>
+<div class="card"><h3>Before switching it on, shadow mode</h3><p>It calculates without sending, and we compare until several days match.</p></div>
+</div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c2-contexto" data-lang="en" lang="en">
+<p class="eye">CASE 2 · LEADERSHIP</p>
+<h2>Leading two live systems while <span class="hot">their replacement is built</span></h2>
+<div class="push"></div>
+<div class="row">
+<div class="card"><p class="num">1,500+</p><p>active users and contractors</p></div>
+<div class="card"><p class="num">2</p><p>systems I lead technically</p></div>
+<div class="card"><p class="num">2</p><p>junior developers on my team</p></div>
+</div>
+<div class="push"></div>
+<p class="say">On the new platform I’m a developer, not the lead: <span class="hot">I bring the business rules</span>, because I’ve spent more years on the systems it replaces.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c2-equipo" data-lang="en" lang="en">
+<p class="eye">CASE 2 · LEADERSHIP</p>
+<h2>How I run <span class="hot">the team</span></h2>
+<div class="push"></div>
+<div class="row" style="gap:20px">
+<div class="card" style="padding:32px 26px"><h3>Planning</h3><p>I share out the work and help set priorities. If someone is blocked, I step in.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Code review</h3><p>I review changes and use each review to teach good practices.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Judgment with AI</h3><p>I teach them to question AI answers and understand what they commit.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Documentation</h3><p>I add to the client’s wiki what only system experts used to know.</p></div>
+<div class="card" style="padding:32px 26px"><h3>Clear limits</h3><p>The team decides on code and local setup. The client approves infrastructure.</p></div>
+</div>
+<div class="card on" style="flex:none;margin-top:28px"><p style="font-size:32px;color:#D6D6D6"><b>Result:</b> today each developer sets up their own AI working environment, looks into improvements in parallel, contributes features, and talks to the functional team because I delegated it. They understand the business end to end, and review my work without being asked.</p></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c3-impacto" data-lang="en" lang="en">
+<p class="eye">CASE 3 · IMPACT</p>
+<h2>Approving hours without <span class="hot">the system seeming frozen</span></h2>
+<div class="push"></div>
+<div class="row">
+<div style="flex:0 0 520px;display:flex;flex-direction:column;gap:24px"><div class="card" style="padding:26px 36px;justify-content:center;gap:8px"><p class="eye dim" style="margin:0">BEFORE</p><p class="num" style="font-size:76px;color:#F5F5F5">&gt;1 min 40 s</p><p>to load the grid</p></div>
+<div class="card on" style="padding:26px 36px;justify-content:center;gap:8px"><p class="eye" style="margin:0">TODAY</p><p class="num">&lt;6 s</p><p>with 200 records and more than 32 columns</p></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px"><p class="eye dim">AN EXAMPLE: THE GRID FOR APPROVING HOURS</p><p><b>More than 150 team leads</b> approve or reject the hours of about 1,400 people there. It looked frozen, and reloading it put even more load on the database.</p><div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Measure</h3><p style="flex:1">I went layer by layer: .NET was loading too many entities.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Split</h3><p style="flex:1">I split the grid into three views, one per type of certifiable hour.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Optimize</h3><p style="flex:1">I defragmented indexes, improved the filters and added paging.</p></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:28px;padding:14px 36px"><h3 class="hot" style="width:200px">Limit</h3><p style="flex:1">I blocked overly broad queries: users can pick up to two of the three types at once.</p></div></div>
+</div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s c3-ia" data-lang="en" lang="en">
+<p class="eye">CASE 3 · IMPACT</p>
+<h2>AI in my daily work, with <span class="hot">human review</span></h2>
+<p class="sub">Tools: <b>Claude Code</b> and <b>GitHub Copilot</b>.</p>
+<div class="push"></div>
+<div class="row">
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><h3>From user story to spec</h3><p>A skill I built turns a request or a bug into a spec. If the task is simple, an automated task completes it on its own and I review the result.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg><h3>Promotion to QA and production</h3><p>Another skill prepares the branches for each environment once a feature is merged.</p></div>
+<div class="card"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /><path d="m16 9-5.5 5.5L8 12" /></svg><h3>Nothing ships unreviewed</h3><p>All generated code is reviewed before it reaches production.</p></div>
+</div>
+<div class="push"></div>
+<p class="say">I’m now learning to <span class="hot">build agents in .NET</span>, with a practice project of my own.</p>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+<section class="s cierre" data-lang="en" lang="en">
+<div class="push"></div>
+<h1>Let’s <span class="hot">keep talking</span></h1>
+<div style="display:flex;flex-direction:column;gap:20px;margin-top:48px">
+<p class="say"><span class="hot">—</span> I’m looking for a team where I can keep learning, close to the code and the users</p>
+<p class="say"><span class="hot">—</span> I can contribute in .NET, Angular and SQL Server, and in gathering requirements</p>
+<p class="say"><span class="hot">—</span> Remote, or hybrid in Buenos Aires City</p>
+</div>
+<div class="row" style="margin-top:64px;align-items:center"><p class="btn"><a href="mailto:santiagocons1206@gmail.com">Contact me by email</a></p><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /><path d="m9 15 6-6" /></svg><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/santiagoconstantopoulos">LinkedIn</a></p></div><div class="link"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6" /><path d="m8 6-6 6 6 6" /></svg><p><a target="_blank" rel="noopener" href="https://github.com/santiconstantopoulos">GitHub</a></p></div></div>
+<div class="push"></div>
+<p class="sign">Santiago Constantopoulos</p>
+</section>
+</main>
+<div class="bar">
+<a href="../" id="back">Portfolio</a><span class="sp"></span>
+<button class="nav" id="prev" type="button">←</button><span class="nav" id="n" aria-live="polite"></span><button class="nav" id="next" type="button">→</button>
+<span class="sp"></span>
+<button type="button" data-l="es" title="Español">ES</button><button type="button" data-l="en" title="English">EN</button>
+<button class="nav" id="fs" type="button"></button>
+</div>
+<script>
+const $=i=>document.getElementById(i),all=[...document.querySelectorAll('.s')],ok=v=>v==='es'||v==='en';
+let L=new URLSearchParams(location.search).get('lang');
+if(!ok(L))try{L=localStorage.getItem('sc-lang')}catch(e){}
+if(!ok(L))L=/^es/i.test(navigator.language||'es')?'es':'en';
+let i=Math.max(0,(parseInt(location.hash.slice(1))||1)-1);
+const mq=matchMedia('(max-width:800px)');
+function draw(){
+ const set=all.filter(s=>s.dataset.lang===L);i=Math.min(set.length-1,Math.max(0,i));
+ for(const s of all)s.hidden=s.dataset.lang!==L||(!mq.matches&&s!==set[i]);
+ $('n').textContent=(i+1)+' / '+set.length;$('prev').disabled=i===0;$('next').disabled=i===set.length-1;
+ document.documentElement.lang=L;const en=L==='en';
+ document.title='Santiago Constantopoulos: '+(en?'experience and case studies':'experiencia y casos');
+ $('prev').setAttribute('aria-label',en?'Previous slide':'Diapositiva anterior');$('next').setAttribute('aria-label',en?'Next slide':'Diapositiva siguiente');
+ $('fs').textContent=en?'Full screen':'Pantalla completa';$('back').href='../?lang='+L;
+ for(const b of document.querySelectorAll('[data-l]'))b.setAttribute('aria-pressed',b.dataset.l===L);
+ const st=$('stage');
+ if(mq.matches)st.style.transform='';else{const w=innerWidth,h=innerHeight-56,k=Math.min(w/1920,h/1080);st.style.transform=`translate(${(w-1920*k)/2}px,${(h-1080*k)/2}px) scale(${k})`}
+}
+function go(d){i+=d;draw();if(!mq.matches)history.replaceState(null,'','#'+(i+1))}
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
+for(const b of document.querySelectorAll('[data-l]'))b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('sc-lang',L)}catch(e){}draw()};
+addEventListener('keydown',e=>{if(mq.matches||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(['ArrowRight','PageDown'].includes(e.key)||(e.key===' '&&!e.target.closest('a,button'))){e.preventDefault();go(1)}
+ else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)}else if(e.key==='Home')go(-99);else if(e.key==='End')go(99)});
+addEventListener('resize',draw);addEventListener('hashchange',()=>{i=(parseInt(location.hash.slice(1))||1)-1;draw()});draw();
+</script></body></html>

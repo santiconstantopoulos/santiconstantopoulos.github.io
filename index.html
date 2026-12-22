@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Constantopoulos</title>
+<meta name="claude:search" content="Personal portfolio and résumé of a full stack .NET developer and functional analyst, switchable between Spanish and English. Visitors read a work-and-study timeline, experience by career stage, projects, skills and education, then use the email, LinkedIn, GitHub and PDF résumé links. Black-on-white CV layout with a condensed headline face and one vermilion bar chart.">
+<meta name="description" content="Santiago Constantopoulos, desarrollador Full Stack .NET y analista funcional en Buenos Aires. Experiencia, proyectos, habilidades y CV en PDF, en español e inglés.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Santiago Constantopoulos, desarrollador Full Stack .NET">
+<meta property="og:description" content="Full Stack .NET Developer, Functional and Systems Analyst in Buenos Aires. Portfolio y CV en español e inglés.">
+<meta property="og:url" content="https://santiconstantopoulos.github.io/">
+<meta property="og:image" content="https://santiconstantopoulos.github.io/og.png">
+<link rel="canonical" href="https://santiconstantopoulos.github.io/">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120d0b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='7' y='5' width='25' height='6' fill='%23ff4a1c'/%3E%3Crect y='13' width='19' height='6' fill='%23ff4a1c'/%3E%3Crect x='15' y='21' width='17' height='6' fill='%23ff4a1c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap">
+<script>{let l=null;const ok=v=>v==='es'||v==='en';try{l=new URLSearchParams(location.search).get('lang')}catch(e){}if(!ok(l)){const h=location.hash.slice(1);if(ok(h))l=h}if(!ok(l)){try{l=localStorage.getItem('sc-lang')}catch(e){}}if(!ok(l))l=/^es\b/i.test(navigator.language||'es')?'es':'en';document.documentElement.lang=l}</script>
+<noscript><style>.fig{display:none}</style></noscript>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#000,#f4eee8);--mute:light-dark(#555,#b4a9a0);--line:light-dark(#dcdcdc,#3a302a);--acc:#ff4a1c;--inv:light-dark(#000,#f4eee8);--inv-ink:light-dark(#fff,#120d0b);--d:"Sofia Sans Condensed","Arial Narrow",Arial,sans-serif;--gut:max(5vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+html[lang=es] body [lang=en],html[lang=en] body [lang=es]{display:none!important}
+h1,h2,h3,h4,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.05}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{text-decoration-color:var(--acc);text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(var(--gut),env(safe-area-inset-left,0px))}
+.in{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.print-only{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:var(--bg);padding:12px 16px}
+.skip:focus{top:12px}
+.top{background:var(--bg);border-bottom:1px solid var(--line);padding-inline:var(--gut)}
+@media(min-width:1000px){.top{position:sticky;top:0;z-index:5}}
+.top .in{display:flex;flex-wrap:wrap;align-items:center;column-gap:20px;min-height:64px}
+.brand{font:800 clamp(18px,5vw,21px)/1 var(--d);text-decoration:none;margin-right:auto;padding:14px 0}
+.nav{display:flex;align-items:center;order:3;flex-basis:100%;margin:0 -10px}
+.nav a{padding:12px 10px;font-size:15px;color:var(--mute);text-decoration:none;white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+.nav .cvl{color:var(--ink);font-weight:600}
+.nav .cvl{order:-1}
+@media(min-width:1000px){.nav{order:0;flex-basis:auto;margin:0}.nav .cvl{border:1.5px solid var(--ink);border-radius:4px;padding:10px 14px;margin-left:12px;order:0}}
+.lang{display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.lang button{font-family:inherit;font-size:14px;font-weight:600;min-width:48px;min-height:42px;border:0;background:none;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+</style>
+<a class="skip" href="#experience"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#top">Santiago Constantopoulos</a>
+    <nav class="nav scroll" aria-label="Secciones" data-es-label="Secciones" data-en-label="Sections">
+      <a href="#experience"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
+      <a href="#projects"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+      <a href="#skills"><span lang="es">Habilidades</span><span lang="en">Skills</span></a>
+      <a href="#education"><span lang="es">Formación</span><span lang="en">Education</span></a>
+      <a href="#contact"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+      <a class="cvl" lang="es" href="cv/Santiago-Constantopoulos-CV-ES.pdf" data-pdf="Santiago-Constantopoulos-CV-ES.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      <a class="cvl" lang="en" href="cv/Santiago-Constantopoulos-CV-EN.pdf" data-pdf="Santiago-Constantopoulos-CV-EN.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma" data-es-label="Idioma" data-en-label="Language">
+      <button type="button" data-set-lang="es" aria-pressed="true" title="Español">ES</button>
+      <button type="button" data-set-lang="en" aria-pressed="false" title="English">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<style>
+.hero{padding-bottom:0}
+.hgrid{display:grid;gap:28px 64px;align-items:end}
+@media(min-width:900px){.hgrid{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+h1{font-size:clamp(40px,5.5vw,52px)}
+.role{font-size:clamp(19px,2.2vw,23px);font-weight:500;line-height:1.3;margin-top:10px}
+.lead{font-size:17px;max-width:62ch;margin-top:18px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);border-top:2px solid var(--ink);font-size:15.5px}
+.facts dt,.facts dd{padding:9px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);padding-right:22px}
+.facts a{overflow-wrap:anywhere}
+@media(max-width:520px){.facts{grid-template-columns:minmax(0,1fr)}.facts dt{padding:10px 0 0;border:0}.facts dd{padding-top:0}}
+</style>
+<section class="band hero" aria-labelledby="name">
+  <div class="in hgrid">
+    <div>
+      <h1 id="name">Santiago Constantopoulos</h1>
+      <p class="role"><span lang="es">Desarrollador Full Stack .NET, analista funcional y de sistemas</span><span lang="en">Full Stack .NET Developer, Functional and Systems Analyst</span></p>
+      <p class="lead" lang="es">Desde 2023 trabajo en Bromus Software para un grupo industrial multinacional, combinando desarrollo y análisis funcional: relevo requerimientos con usuarios y stakeholders, entiendo el proceso de negocio y lo traduzco en soluciones que llevo desde la arquitectura hasta producción. Soy líder técnico de dos sistemas con más de 1.500 usuarios y contratistas activos, coordino a dos desarrolladores y lidero su migración gradual a una nueva plataforma en .NET y Angular.</p>
+      <p class="lead" lang="en">Since 2023 I have worked at Bromus Software for a multinational industrial group, combining development and functional analysis: I gather requirements with users and stakeholders, understand the business process and turn it into solutions that I take from architecture to production. I am the technical lead for two systems with more than 1,500 active users and contractors, I coordinate two developers and I lead their gradual migration to a new .NET and Angular platform.</p>
+    </div>
+    <dl class="facts">
+      <dt><span lang="es">Ubicación</span><span lang="en">Location</span></dt>
+      <dd>Buenos Aires, Argentina</dd>
+      <dt><span lang="es">Correo</span><span lang="en">Email</span></dt>
+      <dd><a href="mailto:santiagocons1206@gmail.com">santiagocons1206@gmail.com</a></dd>
+      <dt>LinkedIn</dt>
+      <dd><a href="https://www.linkedin.com/in/santiagoconstantopoulos/" target="_blank" rel="noopener">linkedin.com/in/santiagoconstantopoulos</a></dd>
+      <dt>GitHub</dt>
+      <dd><a href="https://github.com/santiconstantopoulos" target="_blank" rel="noopener">github.com/santiconstantopoulos</a></dd>
+      <dt class="noprint">CV</dt>
+      <dd class="noprint">
+        <span lang="es"><a href="cv/Santiago-Constantopoulos-CV-ES.pdf" data-pdf="Santiago-Constantopoulos-CV-ES.pdf" target="_blank" rel="noopener">PDF en español</a>, <a href="cv/Santiago-Constantopoulos-CV-EN.pdf" data-pdf="Santiago-Constantopoulos-CV-EN.pdf" target="_blank" rel="noopener">PDF en inglés</a></span>
+        <span lang="en"><a href="cv/Santiago-Constantopoulos-CV-EN.pdf" data-pdf="Santiago-Constantopoulos-CV-EN.pdf" target="_blank" rel="noopener">PDF in English</a>, <a href="cv/Santiago-Constantopoulos-CV-ES.pdf" data-pdf="Santiago-Constantopoulos-CV-ES.pdf" target="_blank" rel="noopener">PDF in Spanish</a></span>
+      </dd>
+      <dt class="noprint"><span lang="es">Presentación</span><span lang="en">Presentation</span></dt>
+      <dd class="noprint"><a href="presentacion/"><span lang="es">Trayectoria y tres casos de trabajo</span><span lang="en">Career path and three work cases</span></a></dd>
+      <dt class="print-only">Portfolio</dt>
+      <dd class="print-only"><a href="https://santiconstantopoulos.github.io/">santiconstantopoulos.github.io</a></dd>
+    </dl>
+  </div>
+
+<style>
+.fig{margin-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
+.fig figcaption{font-size:17px;font-weight:600}
+.chart{--bleed:calc((100vw - min(1240px,100vw - 2*var(--gut)))/2);position:relative;margin-top:12px;padding-top:30px;min-height:270px}
+.tick{position:absolute;top:0;bottom:0;border-left:1px solid var(--line);padding-left:7px;font-size:14px;line-height:20px;color:var(--mute)}
+.tick.now{left:auto;right:0;border-left:0;border-right:2px solid var(--ink);padding:0 7px 0 0;color:var(--ink);font-weight:600}
+.row{position:relative;height:70px;margin-bottom:10px}
+.track{position:absolute;inset:0}
+.bar{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);background:var(--acc)}
+.bar.or{width:auto;right:calc(-1*var(--bleed))}
+.bar.ol{left:calc(-1*var(--bleed));width:calc(var(--w) + var(--bleed))}
+.bar.join{box-shadow:inset 3px 0 0 var(--bg)}
+.lb{position:absolute;z-index:1;top:0;bottom:0;left:var(--x);display:flex;flex-direction:column;justify-content:center;padding:0 16px;color:#000;line-height:1.3}
+.lb b{font-weight:600}
+.lb .dt{font-size:14.5px}
+@media(max-width:640px){.chart{min-height:0}.row{height:auto;margin-bottom:16px}.lb{position:relative;left:0;width:fit-content;padding:0 10px 6px 0;background:var(--bg);color:var(--ink)}.track{position:relative;height:18px}}
+</style>
+  <figure class="in fig">
+    <figcaption><span lang="es">Trabajo y estudio en paralelo desde 2023</span><span lang="en">Working and studying in parallel since 2023</span></figcaption>
+    <div class="chart" id="chart"></div>
+  </figure>
+</section>
+
+<style>
+.sec{border-top:3px solid var(--ink);padding-top:clamp(18px,2.5vw,28px)}
+.sec>h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:clamp(22px,3.5vw,44px)}
+.cv{display:grid;gap:12px 48px}
+@media(min-width:900px){.cv{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}}
+.cv+.cv{margin-top:36px;padding-top:32px;border-top:1px solid var(--line)}
+.meta h3{font-size:26px}
+.meta p{font-size:15px;color:var(--mute);margin-top:6px}
+.meta .when{color:var(--ink);font-weight:600;margin-top:10px}
+.stage+.stage,.item+.item{margin-top:32px}
+.body h4{font-size:19px;font-weight:600;line-height:1.3}
+.date{font-size:15px;color:var(--mute);margin-top:2px}
+.body ul{padding-left:1.15em;margin-top:12px;max-width:74ch}
+.body li{margin-top:7px;padding-left:4px}
+.body li::marker{color:var(--mute)}
+.item p,.body>p{max-width:74ch;margin-top:8px}
+.tech{font-size:15px;color:var(--mute)}
+.note{font-size:14.5px;color:var(--mute);margin-top:28px;padding-top:14px;border-top:1px solid var(--line);max-width:74ch}
+.rows{border-top:2px solid var(--ink)}
+.rows>div{display:grid;gap:3px 24px;padding:12px 0;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.rows>div{grid-template-columns:minmax(0,15rem) minmax(0,1fr);column-gap:48px}}
+.rows dt{font-weight:600}
+.rows dd{max-width:74ch}
+.sub{font-size:26px;margin:44px 0 14px}
+</style>
+<section class="band" id="experience" aria-labelledby="h-exp">
+  <div class="in sec">
+    <h2 id="h-exp"><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
+    <article class="cv">
+      <div class="meta">
+        <h3>Bromus Software</h3>
+        <p><span lang="es">Software factory, Buenos Aires. Cliente principal: grupo industrial multinacional.</span><span lang="en">Software factory, Buenos Aires. Main client: a multinational industrial group.</span></p>
+        <p class="when"><span lang="es">Abril de 2023 – actualidad</span><span lang="en">April 2023 – present</span></p>
+      </div>
+      <div class="body">
+        <section class="stage">
+          <h4><span lang="es">Desarrollador Full Stack .NET Semi-Senior Avanzado</span><span lang="en">Semi-Senior Advanced Full Stack .NET Developer</span></h4>
+          <p class="date"><span lang="es">Abril de 2025 – actualidad</span><span lang="en">April 2025 – present</span></p>
+          <ul lang="es">
+            <li>Líder técnico de dos sistemas de gestión de horas laborales, costos y órdenes de compra, con más de 1.500 usuarios y contratistas activos. A cargo de un equipo de dos desarrolladores: planificación, revisiones de código y mentoreo.</li>
+            <li>Análisis funcional: soy el punto de contacto directo con usuarios clave y stakeholders del negocio. Relevo requerimientos, analizo procesos de horas, costos, contratos y compras, y propongo mejoras que traduzco en specs funcionales y técnicas.</li>
+            <li>Diseñé la nueva plataforma de gestión de contratos y contratistas como monolito modular (un DbContext por funcionalidad, MediatR/CQRS, Angular y APIs REST con Swagger) y lidero la migración gradual: decenas de procedimientos almacenados pasan a Entity Framework Core mientras los sistemas heredados siguen en producción.</li>
+            <li>Desarrollo con agentes de IA (Claude Code, GitHub Copilot) aplicando Spec-Driven Development: de la historia de usuario relevada a la spec, la implementación y los tests, con skills propias para automatizar flujos y revisión de todo el código generado.</li>
+            <li>Administro los pipelines de CI/CD en Azure DevOps y participo en la migración on-premise a Azure (App Service, Azure SQL Database, Azure Functions). Pruebas con xUnit, Moq, Jasmine, Karma y Playwright.</li>
+            <li>Para el área de producto de Bromus desarrollé una plataforma de agricultura de precisión que analiza ortomosaicos tomados con drones en plantaciones de caña de azúcar y genera mapas georreferenciados con conteo de surcos y analítica por parcela. Fui responsable de la integración y de las vistas de posprocesamiento.</li>
+          </ul>
+          <ul lang="en">
+            <li>Technical lead for two systems that manage labor hours, costs and purchase orders, with more than 1,500 active users and contractors. I lead a two-developer team: planning, code reviews and mentoring.</li>
+            <li>Functional analysis: I am the direct point of contact for key users and business stakeholders. I gather requirements, analyze hours, cost, contract and purchasing processes, and propose improvements that I turn into functional and technical specs.</li>
+            <li>Designed the new contract and contractor management platform as a modular monolith (one DbContext per feature, MediatR/CQRS, Angular and REST APIs with Swagger) and lead its gradual migration: dozens of stored procedures move to Entity Framework Core while the legacy systems keep running in production.</li>
+            <li>AI-assisted development (Claude Code, GitHub Copilot) using Spec-Driven Development: from the gathered user story to spec, implementation and tests, with custom skills that automate workflows and review of all generated code.</li>
+            <li>Manage the CI/CD pipelines in Azure DevOps and contribute to the on-premises migration to Azure (App Service, Azure SQL Database, Azure Functions). Testing with xUnit, Moq, Jasmine, Karma and Playwright.</li>
+            <li>For Bromus's product area I developed a precision agriculture platform that analyzes drone orthomosaics of sugarcane plantations and generates georeferenced maps with furrow counts and per-plot analytics. I was responsible for integration and the post-processing views.</li>
+          </ul>
+        </section>
+        <section class="stage">
+          <h4><span lang="es">Desarrollador Full Stack .NET Semi-Senior</span><span lang="en">Semi-Senior Full Stack .NET Developer</span></h4>
+          <p class="date"><span lang="es">Abril de 2023 – marzo de 2025</span><span lang="en">April 2023 – March 2025</span></p>
+          <ul lang="es">
+            <li>Desarrollé tres sistemas para el cliente con .NET Core, Angular, SQL Server y Hangfire: gestión de incidentes de seguridad, salud y medio ambiente; reporte de fallas web y móvil con notificaciones urgentes; y análisis de productividad para la cadena de suministro.</li>
+            <li>Optimicé consultas T-SQL en SQL Server de producción mediante el análisis de planes de ejecución y reduje los tiempos de respuesta de varios módulos.</li>
+            <li>Mantenimiento de aplicaciones heredadas en .NET Framework (VB.NET, ASP.NET MVC con Razor) y .NET Core 2.1.</li>
+          </ul>
+          <ul lang="en">
+            <li>Built three systems for the client with .NET Core, Angular, SQL Server and Hangfire: health, safety and environment incident management; web and mobile fault reporting with urgent notifications; and productivity analysis for the supply chain.</li>
+            <li>Optimized T-SQL queries on production SQL Server through execution plan analysis, reducing response times across several modules.</li>
+            <li>Maintained legacy applications in .NET Framework (VB.NET, ASP.NET MVC with Razor) and .NET Core 2.1.</li>
+          </ul>
+        </section>
+        <p class="note"><span lang="es">Por confidencialidad, describo los sistemas por su función y no por su nombre interno.</span><span lang="en">For confidentiality, systems are described by what they do rather than by their internal names.</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="projects" aria-labelledby="h-proj">
+  <div class="in sec">
+    <h2 id="h-proj"><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+    <article class="cv">
+      <div class="meta">
+        <h3><span lang="es">Proyecto final de carrera</span><span lang="en">Final degree project</span></h3>
+        <p>Universidad Nacional de la Patagonia San Juan Bosco</p>
+        <p class="when"><span lang="es">Marzo – junio de 2025</span><span lang="en">March – June 2025</span></p>
+      </div>
+      <div class="body">
+        <h4><span lang="es">App de reservas para un gimnasio</span><span lang="en">Class booking app for a gym</span></h4>
+        <ul lang="es">
+          <li>Aplicación multiplataforma en Flutter para gestionar las reservas de clases de un gimnasio de Esquel, Chubut, con roles de usuario y de administrador.</li>
+          <li>Reservas con cupos y lista de espera con promoción automática; ingreso con código QR y consumo automático de créditos del pase de clases.</li>
+          <li>Datos NoSQL en Firestore (subcolecciones y relaciones desnormalizadas), autenticación con Firebase Auth (Google Sign-In) y archivos en Firebase Storage.</li>
+        </ul>
+        <ul lang="en">
+          <li>Cross-platform Flutter app to manage class bookings for a gym in Esquel, Chubut, with user and administrator roles.</li>
+          <li>Bookings with capacity limits and a waitlist with automatic promotion; QR code check-in with automatic use of class-pass credits.</li>
+          <li>NoSQL data in Firestore (subcollections and denormalized relationships), authentication with Firebase Auth (Google Sign-In) and files in Firebase Storage.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="cv">
+      <div class="meta">
+        <h3><span lang="es">Proyectos universitarios</span><span lang="en">University projects</span></h3>
+        <p>Universidad Nacional de la Patagonia San Juan Bosco</p>
+        <p class="when"><span lang="es">Marzo de 2024 – junio de 2025</span><span lang="en">March 2024 – June 2025</span></p>
+      </div>
+      <div class="body">
+        <div class="item">
+          <h4><span lang="es">Modelo de credit scoring</span><span lang="en">Credit scoring model</span></h4>
+          <p lang="es">Regresión logística sobre el dataset German Credit, convertida en una scorecard de 300 a 700 puntos con un AUC de 0,771. Aplicación en Next.js y TypeScript sobre Supabase (PostgreSQL), con scripts en Python y reentrenamiento versionado.</p>
+          <p lang="en">Logistic regression on the German Credit dataset, turned into a 300 to 700 point scorecard with an AUC of 0.771. Next.js and TypeScript app on Supabase (PostgreSQL), with Python scripts and versioned retraining.</p>
+        </div>
+        <div class="item">
+          <h4><span lang="es">Tableros de Power BI</span><span lang="en">Power BI dashboards</span></h4>
+          <p lang="es">Informes de análisis de datos y tableros para clientes de Esquel, Chubut, que convierten datos crudos en métricas para la toma de decisiones.</p>
+          <p lang="en">Data analysis reports and dashboards for clients in Esquel, Chubut, turning raw data into metrics for decision-making.</p>
+        </div>
+        <div class="item">
+          <h4><span lang="es">Inicio de sesión integrado con un ERP</span><span lang="en">Sign-in integrated with an ERP</span></h4>
+          <p lang="es">Sistema de inicio de sesión web y móvil integrado con el ERP de una cooperativa de Trevelin, Chubut, que utiliza su sistema de facturación.</p>
+          <p lang="en">Web and mobile sign-in system integrated with the ERP of a cooperative in Trevelin, Chubut, and used by its billing system.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="approach" aria-labelledby="h-app">
+  <div class="in sec">
+    <h2 id="h-app"><span lang="es">Cómo trabajo</span><span lang="en">How I work</span></h2>
+    <dl class="rows">
+      <div><dt><span lang="es">Ownership y alta iniciativa</span><span lang="en">Ownership and high agency</span></dt><dd><span lang="es">Me hago cargo de punta a punta, desde el relevamiento hasta la puesta en producción, con migraciones graduales que no interrumpen la operación.</span><span lang="en">End-to-end accountability, from requirements gathering to production rollout, with gradual migrations that do not disrupt live operations.</span></dd></div>
+      <div><dt><span lang="es">Liderazgo técnico y mentoreo</span><span lang="en">Technical leadership and mentoring</span></dt><dd><span lang="es">Planifico tareas, reviso código y acompaño a un equipo de dos desarrolladores en sistemas críticos.</span><span lang="en">I plan tasks, review code and mentor a two-developer team on mission-critical systems.</span></dd></div>
+      <div><dt><span lang="es">Relevamiento y foco en el negocio</span><span lang="en">Client discovery and business alignment</span></dt><dd><span lang="es">Convierto conversaciones directas con usuarios y stakeholders en funcionalidades concretas y mejoras de procesos.</span><span lang="en">I turn direct conversations with users and stakeholders into practical features and workflow improvements.</span></dd></div>
+      <div><dt><span lang="es">Adaptabilidad y trabajo ágil</span><span lang="en">Adaptability and agile execution</span></dt><dd><span lang="es">Me muevo con soltura entre arquitecturas modernas, código heredado (.NET Framework y .NET Core) y equipos Scrum, aun cuando cambian los requisitos.</span><span lang="en">Comfortable across modern architectures, legacy codebases (.NET Framework and .NET Core) and Scrum workflows as requirements shift.</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="skills" aria-labelledby="h-skills">
+  <div class="in sec">
+    <h2 id="h-skills"><span lang="es">Habilidades técnicas</span><span lang="en">Technical skills</span></h2>
+    <dl class="rows">
+      <div><dt>Back end</dt><dd>C#, .NET 8, .NET 6, .NET Core 2.1, .NET Framework, ASP.NET Core Web API, ASP.NET MVC, Razor, VB.NET, Entity Framework Core, LINQ, MediatR, CQRS, SOLID, <span lang="es">inyección de dependencias, APIs REST</span><span lang="en">dependency injection, REST APIs</span>, Swagger/OpenAPI, SignalR, Hangfire, Python (Pandas), Java</dd></div>
+      <div><dt>Front end</dt><dd>Angular, TypeScript, RxJS, JavaScript, HTML, CSS, jQuery, AJAX, Flutter</dd></div>
+      <div><dt><span lang="es">Bases de datos</span><span lang="en">Databases</span></dt><dd><span lang="es">SQL Server, T-SQL, procedimientos almacenados, optimización de consultas, índices, Firestore (NoSQL), PostgreSQL</span><span lang="en">SQL Server, T-SQL, stored procedures, query optimization, indexing, Firestore (NoSQL), PostgreSQL</span></dd></div>
+      <div><dt><span lang="es">DevOps y cloud</span><span lang="en">DevOps and cloud</span></dt><dd><span lang="es">Azure DevOps, pipelines de CI/CD (YAML), Docker, Git, Azure App Service, Azure SQL Database, Azure Functions, Microsoft Entra ID, Azure Blob Storage, Application Insights, Power BI</span><span lang="en">Azure DevOps, CI/CD pipelines (YAML), Docker, Git, Azure App Service, Azure SQL Database, Azure Functions, Microsoft Entra ID, Azure Blob Storage, Application Insights, Power BI</span></dd></div>
+      <div><dt>Testing</dt><dd><span lang="es">xUnit, Moq, Jasmine, Karma, Playwright (E2E), pruebas unitarias y de integración</span><span lang="en">xUnit, Moq, Jasmine, Karma, Playwright (E2E), unit and integration testing</span></dd></div>
+      <div><dt><span lang="es">IA aplicada al desarrollo</span><span lang="en">AI-assisted engineering</span></dt><dd><span lang="es">Claude Code, GitHub Copilot, Spec-Driven Development, revisión del código generado por IA</span><span lang="en">Claude Code, GitHub Copilot, Spec-Driven Development, review of AI-generated code</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="h-edu">
+  <div class="in sec">
+    <h2 id="h-edu"><span lang="es">Formación</span><span lang="en">Education</span></h2>
+    <dl class="rows">
+      <div><dt><span lang="es">Ingeniería en Informática (grado)</span><span lang="en">Computer Engineering, bachelor's degree</span></dt><dd>Universidad Argentina de la Empresa (UADE)<br><span lang="es">2025 – actualidad</span><span lang="en">2025 – present</span></dd></div>
+      <div><dt><span lang="es">Analista Programador Universitario (pregrado)</span><span lang="en">University Programmer Analyst, associate degree</span></dt><dd>Universidad Nacional de la Patagonia San Juan Bosco (UNPSJB)<br><span lang="es">Egresado en 2025</span><span lang="en">Graduated in 2025</span></dd></div>
+    </dl>
+    <h3 class="sub"><span lang="es">Idiomas</span><span lang="en">Languages</span></h3>
+    <dl class="rows">
+      <div><dt><span lang="es">Español</span><span lang="en">Spanish</span></dt><dd><span lang="es">Nativo</span><span lang="en">Native</span></dd></div>
+      <div><dt><span lang="es">Inglés</span><span lang="en">English</span></dt><dd><span lang="es">Intermedio alto (B2)</span><span lang="en">Upper-intermediate (B2)</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--inv);color:var(--inv-ink)}
+.contact .in{display:grid;gap:18px 48px}
+@media(min-width:900px){.contact .in{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}}
+.contact h2{font-size:clamp(32px,4.4vw,44px)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:14px}
+.mail a{font:700 clamp(26px,3.8vw,42px)/1.1 var(--d);overflow-wrap:anywhere}
+.copy{font-family:inherit;font-size:15px;font-weight:600;color:inherit;background:none;border:1.5px solid currentColor;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
+.copy .c1,.copy.ok .c0{display:none}.copy.ok .c1{display:inline}
+.clinks{display:flex;flex-wrap:wrap;gap:4px 32px;margin:20px 0 0;padding:0;list-style:none}
+.clinks a{display:inline-block;padding:10px 0}
+.foot{grid-column:1/-1;margin-top:40px;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent);font-size:14px;opacity:.8}
+</style>
+<section class="band contact" id="contact" aria-labelledby="h-contact">
+  <div class="in">
+    <h2 id="h-contact"><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
+    <div>
+      <p><span lang="es">Para propuestas laborales o consultas, escribime por correo.</span><span lang="en">For job opportunities or questions, please email me.</span></p>
+      <p class="mail"><a id="mail" href="mailto:santiagocons1206@gmail.com">santiagocons1206@gmail.com</a>
+        <button class="copy" id="copy" type="button"><span class="c0"><span lang="es">Copiar</span><span lang="en">Copy</span></span><span class="c1"><span lang="es">Copiado</span><span lang="en">Copied</span></span></button>
+        <span class="sr" id="copy-status" role="status"></span>
+      </p>
+      <ul class="clinks">
+        <li><a href="https://www.linkedin.com/in/santiagoconstantopoulos/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/santiconstantopoulos" target="_blank" rel="noopener">GitHub</a></li>
+        <li><span lang="es"><a href="cv/Santiago-Constantopoulos-CV-ES.pdf" data-pdf="Santiago-Constantopoulos-CV-ES.pdf" target="_blank" rel="noopener">CV en español (PDF)</a></span><span lang="en"><a href="cv/Santiago-Constantopoulos-CV-EN.pdf" data-pdf="Santiago-Constantopoulos-CV-EN.pdf" target="_blank" rel="noopener">CV in English (PDF)</a></span></li>
+        <li><span lang="es"><a href="cv/Santiago-Constantopoulos-CV-EN.pdf" data-pdf="Santiago-Constantopoulos-CV-EN.pdf" target="_blank" rel="noopener">CV en inglés (PDF)</a></span><span lang="en"><a href="cv/Santiago-Constantopoulos-CV-ES.pdf" data-pdf="Santiago-Constantopoulos-CV-ES.pdf" target="_blank" rel="noopener">CV in Spanish (PDF)</a></span></li>
+      </ul>
+    </div>
+    <p class="foot"><span lang="es">© 2026 Santiago Constantopoulos. Actualizado en diciembre de 2026.</span><span lang="en">© 2026 Santiago Constantopoulos. Updated December 2026.</span></p>
+  </div>
+</section>
+
+</main>
+
+<style>
+@media print{
+  @page{size:A4;margin:13mm 14mm 14mm}
+  :root{color-scheme:light;--bg:#fff;--ink:#000;--mute:#333;--line:#bbb}
+  body{font-size:9.6pt;line-height:1.38;font-variant-ligatures:none}
+  .top,.skip,.fig,.noprint,.contact{display:none!important}
+  .print-only{display:inline}
+  .band{padding:0}
+  .hgrid{display:block}
+  h1{font-size:22pt}
+  .role{font-size:12pt;margin-top:2pt}
+  .lead{font-size:9.6pt;max-width:none;margin-top:6pt}
+  .facts{display:block;border:0;margin-top:6pt;font-size:9pt}
+  .facts dt,.facts dd{display:inline;padding:0;border:0}
+  .facts dt{color:#000;font-weight:600}
+  .facts dt::after{content:": "}
+  .facts dd::after{content:"  |  ";white-space:pre}
+  .facts dd:last-of-type::after{content:""}
+  a{text-decoration:none}
+  .sec{border-top:1.2pt solid #000;padding-top:4pt;margin-top:10pt}
+  .sec>h2{font-size:13pt;margin-bottom:5pt}
+  .cv{display:block}
+  .cv+.cv{margin-top:7pt;padding-top:0;border:0}
+  .meta h3{display:inline;font-size:11.5pt}
+  .meta p{display:inline;font-size:9.6pt;color:#000;font-weight:400;margin:0}
+  .meta p::before{content:"  |  ";white-space:pre}
+  .stage+.stage,.item+.item{margin-top:5pt}
+  .body h4{font-size:10.2pt;margin-top:4pt}
+  .date{font-size:9.2pt}
+  .body ul{margin-top:2pt;max-width:none}
+  .body li{margin-top:1.5pt}
+  .item p,.body>p,.rows dd{max-width:none;margin-top:1pt}
+  .note{margin-top:5pt;padding:0;border:0;font-size:8.8pt}
+  .rows{border:0;margin-top:2pt}
+  .rows>div{display:block;padding:1.2pt 0;border:0}
+  .rows dt,.rows dd{display:inline}
+  .rows dt::after{content:": "}
+  .rows dd br{display:none}
+  .rows dd br+span::before{content:", "}
+  .sub{font-size:11.5pt;margin:7pt 0 2pt}
+  li,.rows>div{break-inside:avoid}
+  h2,h3,h4,.meta{break-after:avoid}
+}
+</style>
+
+<script>
+{
+const H=document.documentElement;
+const btns=[...document.querySelectorAll('[data-set-lang]')];
+const setLang=(l,save)=>{
+  H.lang=l;
+  for(const b of btns)b.setAttribute('aria-pressed',String(b.dataset.setLang===l));
+  for(const e of document.querySelectorAll('[data-en-label]'))e.setAttribute('aria-label',l==='en'?e.dataset.enLabel:e.dataset.esLabel);
+  if(save){try{localStorage.setItem('sc-lang',l)}catch(e){}}
+};
+for(const b of btns)b.addEventListener('click',()=>setLang(b.dataset.setLang,true));
+setLang(H.lang==='en'?'en':'es',false);
+window.setLang=setLang;
+
+const chart=document.getElementById('chart');
+const now=new Date();
+const t0=new Date(2023,0,1).getTime();
+const t1=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime();
+const pct=(y,m)=>Math.max(0,Math.min(100,(new Date(y,m-1,1).getTime()-t0)/(t1-t0)*100));
+const rows=[
+  [{es:'Bromus Software, Semi-Senior',en:'Bromus Software, Semi-Senior',des:'Abr 2023 – mar 2025',den:'Apr 2023 – Mar 2025',s:[2023,4],e:[2025,4]},
+   {es:'Semi-Senior Avanzado',en:'Semi-Senior Advanced',des:'Abr 2025 – hoy',den:'Apr 2025 – today',s:[2025,4],j:1}],
+  [{es:'Analista Programador Universitario, UNPSJB',en:'University Programmer Analyst, UNPSJB',des:'Egreso en 2025',den:'Graduated in 2025',e:[2025,7]}],
+  [{es:'Ingeniería en Informática, UADE',en:'Computer Engineering, UADE',des:'2025 – hoy',den:'2025 – today',s:[2025,1]}]
+];
+let h='';
+for(let y=2023;y<=now.getFullYear();y++){const x=pct(y,1);if(x<90)h+=`<span class="tick" style="left:${x.toFixed(2)}%">${y}</span>`}
+h+='<span class="tick now"><span lang="es">hoy</span><span lang="en">today</span></span>';
+h+=rows.map(segs=>{
+  let lb='',tr='';
+  for(const r of segs){
+    const l=r.s?pct(...r.s):0,e=r.e?pct(...r.e):100;
+    const c=(r.s?'':' ol')+(r.e?'':' or')+(r.j?' join':'');
+    lb+=`<p class="lb" style="--x:${l.toFixed(2)}%"><b><span lang="es">${r.es}</span><span lang="en">${r.en}</span></b><span class="dt"><span lang="es">${r.des}</span><span lang="en">${r.den}</span></span></p>`;
+    tr+=`<div class="bar${c}" style="--l:${l.toFixed(2)}%;--w:${(e-l).toFixed(2)}%"></div>`;
+  }
+  return `<div class="row">${lb}<div class="track">${tr}</div></div>`;
+}).join('');
+chart.innerHTML=h;
+
+const cp=document.getElementById('copy');
+const st=document.getElementById('copy-status');
+cp.addEventListener('click',async()=>{
+  try{
+    await navigator.clipboard.writeText('santiagocons1206@gmail.com');
+    cp.classList.add('ok');
+    st.textContent=H.lang==='en'?'Email address copied':'Correo copiado';
+    setTimeout(()=>{cp.classList.remove('ok');st.textContent=''},2200);
+  }catch(e){
+    const r=document.createRange();r.selectNodeContents(document.getElementById('mail'));
+    const s=getSelection();s.removeAllRanges();s.addRange(r);
+  }
+});
+
+if(window.claude&&typeof window.claude.use==='function'){
+  Promise.resolve(window.claude.use('downloads')).then(dl=>{
+    if(!dl)return;
+    for(const a of document.querySelectorAll('a[data-pdf]'))a.addEventListener('click',async ev=>{
+      ev.preventDefault();
+      try{
+        const res=await fetch(a.getAttribute('href'));
+        if(!res.ok)throw new Error('fetch');
+        await dl.save({filename:a.dataset.pdf,data:await res.blob()});
+      }catch(err){if(!err||!err.code)window.open(a.href,'_blank','noopener')}
+    });
+  }).catch(()=>{});
+}
+}
+</script>
+</body>
+</html>
